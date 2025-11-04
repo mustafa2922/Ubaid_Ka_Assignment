@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+      }
+      #navbar {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+      }
+      .nav {
+        border-bottom: 1px solid #555;
+        text-transform: capitalize;
+      }
+      .nav > ul {
+        list-style-type: none;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        margin: 0;
+        padding: 0;
+      }
+      .logo {
+        height: 50px;
+        width: 50px;
+      }
+      .btn {
+        border: none;
+        height: 40px;
+        width: 95px;
+        border-radius: 15px;
+        background-color: #4caf50;
+        color: #ffffff;
+        font-style: italic;
+      }
+      .searchBox {
+        display: flex;
+        align-items: center;
+        background-color: #fff;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        padding: 5px 8px;
+      }
+
+      .searchBox > input {
+        border: none;
+        outline: none;
+        font-size: 14px;
+      }
+
+      .searchBox > i {
+        color: #555;
+      }
+
+      .iEl {
+        color: rgb(151, 99, 246);
+      }
+      .nav2 {
+        background-color: #282a35;
+      }
+      .nav2 li {
+        color: white;
+        padding: 14px 20px;
+        font-weight: bold;
+        font-size: 14px;
+      }
+      .section {
+        display: flex;
+      }
+      .sidebar {
+        width: 220px;
+        height: 100vh;
+        overflow-y: auto;
+        padding-top: 20px;
+      }
+
+      .sidebar ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .sidebar li {
+        padding: 10px 20px;
+        text-transform: capitalize;
+        font-size: 15px;
+        cursor: pointer;
+      }
+
+      .sidebar li:hover {
+        background-color: #04aa6d;
+        color: white;
+      }
+      .textBox {
+        border: 2px solid red;
+        height: 100vh;
+        width: 100%;
+        overflow-y: auto;
+      }
+      .nav1 {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background-color: white;
+      }
+
+      .nav2 {
+        position: fixed;
+        top: 50px; /* nav1 ke neeche fix karne ke liye */
+        left: 0;
+        width: 100%;
+        background-color: #282a35;
+      }
+
+      .section {
+        margin-top: 120px; /* nav1 + nav2 ki total height */
+      }
+    </style>
+  </head>
+  <body>
+    <div id="navbar">
+      <div class="nav nav1">
+        <!-- <div class="logo"><img src="./images/77673807.png" alt="lgoo"></div> -->
+        <ul>
+          <li><img src="./images/77673807.png" alt="img" class="logo" /></li>
+          <li>tutorials</li>
+          <li>references</li>
+          <li>exercises</li>
+          <li>certificates</li>
+          <li class="searchBox">
+            <input type="text" placeholder="Search..." class="inputEl" />
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </li>
+
+          <li>
+            <i class="fa-solid fa-graduation-cap fa-sm iEl"></i>
+            for Teachers
+          </li>
+          <li>
+            <i class="fa-regular fa-star iEl"></i>
+            upgrade
+          </li>
+          <li>
+            <i class="fa-solid fa-cart-shopping iEl"></i>
+            get Certified
+          </li>
+          <li>
+            <button class="btn">
+              <i class="fa-regular fa-user"></i>
+              sign in
+            </button>
+          </li>
+        </ul>
+      </div>
+      <div class="nav nav2">
+        <ul>
+          <li>html</li>
+          <li>css</li>
+          <li>javascript</li>
+          <li>sql</li>
+          <li>python</li>
+          <li>java</li>
+          <li>php</li>
+          <li>c</li>
+          <li>c++</li>
+          <li>c#</li>
+          <li>bootstrap</li>
+          <li>react</li>
+          <li>mysql</li>
+          <li>jquery</li>
+          <li>excel</li>
+          <li>xml</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="sidebar">
+        <ul>
+          <li>css tutorial</li>
+          <li>css introduction</li>
+          <li>css syntax</li>
+          <li>css selectors</li>
+          <li>css colors</li>
+          <li>css background</li>
+          <li>css borders</li>
+          <li>css margins</li>
+          <li>css padding</li>
+          <li>css height/width</li>
+          <li>css box model</li>
+          <li>css outline</li>
+          <li>css text</li>
+          <li>css fonts</li>
+          <li>css icons</li>
+          <li>css links</li>
+          <li>css lists</li>
+          <li>css tables</li>
+          <li>css display</li>
+          <li>css position</li>
+          <li>css z-index</li>
+          <li>css overflow</li>
+          <li>css float</li>
+          <li>css inline-block</li>
+          <li>css align</li>
+          <li>css combinators</li>
+          <li>css pseudo-classes</li>
+          <li>css pseudo-elements</li>
+          <li>css opacity</li>
+          <li>css navigation bar</li>
+          <li>css dropdowns</li>
+          <li>css image gallery</li>
+          <li>css forms</li>
+          <li>css flexbox</li>
+          <li>css grid</li>
+          <li>css media queries</li>
+          <li>css variables</li>
+        </ul>
+      </div>
+
+      <div class="textBox">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Culpa delectus
+        iusto praesentium rem minus dolorem tempora, ullam esse labore adipisci?
+        Quibusdam consectetur officiis id ex a optio ipsa inventore doloribus.
+        Facilis officia cum deleniti laboriosam accusantium atque ipsam, sit
+        libero, ipsa minima itaque at ducimus temporibus soluta iure
+        repellendus. Placeat unde suscipit corrupti velit officiis illum
+        reiciendis, obcaecati vero consectetur laudantium expedita commodi,
+        quaerat doloremque hic voluptates consequuntur voluptas, magnam fuga ad?
+        At, iste, cupiditate illo accusantium vero quod aliquid veniam nihil
+        iusto cum nulla? Voluptas ipsa quod praesentium neque fugiat, est
+        perferendis ut architecto in nam? Earum laborum explicabo a nobis
+        dolorem magnam sapiente veritatis incidunt suscipit libero ea recusandae
+        nihil, voluptatibus qui quo iure ipsum laboriosam reiciendis eveniet
+        beatae distinctio itaque assumenda sit! Quo animi necessitatibus
+        consectetur nulla voluptates obcaecati delectus, numquam at a nesciunt.
+        Nulla vitae atque, doloremque cumque eius tempora beatae, itaque ipsam
+        exercitationem id praesentium debitis maiores tempore sapiente
+        recusandae odio consequuntur similique et. Cupiditate maiores placeat
+        beatae in totam itaque quaerat ad? Quisquam animi laborum debitis
+        placeat, nostrum quae incidunt nulla unde. Doloribus sint distinctio aut
+        vel modi quas eligendi reiciendis aliquid dolor illum, voluptatum
+        fugiat, maiores tenetur nisi? Itaque a sunt mollitia atque debitis rerum
+        reiciendis consequuntur voluptas cumque! Tempore error tempora
+        temporibus, ex voluptas recusandae eaque inventore dignissimos velit
+        minus ipsa omnis magnam rem soluta vitae assumenda officiis molestias
+        reprehenderit rerum, ad neque dicta quidem maxime porro? Odit iste illo
+        eveniet doloribus maiores ipsum eligendi ut saepe magni, ducimus ad,
+        labore corrupti veritatis. Commodi cumque dicta officiis labore enim,
+        voluptate, accusamus molestias eos esse dignissimos tenetur illo natus
+        iste minus voluptatem dolores ullam numquam ratione provident beatae
+        minima reiciendis! Recusandae, officiis vero. Eos explicabo aliquam,
+        atque autem consequuntur vitae repellat voluptas, enim odit aspernatur
+        iure ullam provident adipisci quas? Quod provident repellat eum
+        asperiores minima ipsa tempora adipisci quasi non cum quaerat possimus
+        voluptas excepturi quos maxime libero aliquid tenetur ab rem officiis,
+        fuga iure. Placeat, odit amet delectus laborum ab hic est, ducimus
+        eligendi, quos recusandae quo? Dicta enim obcaecati tempore voluptates
+        laudantium fugit ipsa officiis reprehenderit, nihil ratione vero sunt
+        voluptas quis, culpa expedita ducimus quibusdam sed rem architecto
+        optio, impedit adipisci. Facere expedita suscipit pariatur recusandae
+        accusantium temporibus saepe et quidem sint modi. Voluptas, labore aut?
+        Omnis, laborum. Quasi porro mollitia ullam tenetur at amet quia laborum
+        quam vel odit molestiae eos rem sint soluta iste, animi atque ipsum ab
+        illo ad ut voluptatum incidunt ipsa autem! Totam, laboriosam architecto.
+        Placeat sint, soluta expedita cupiditate modi perferendis quibusdam
+        provident alias ab obcaecati reiciendis voluptatibus fugiat accusamus
+        ipsa doloribus a quo illum distinctio dolorem iure! Hic tempora, sed
+        beatae, nisi accusamus autem similique cumque voluptas quaerat placeat
+        laboriosam, vero esse consectetur iusto et eius natus neque amet earum
+        sapiente labore explicabo itaque deleniti omnis. Placeat excepturi a
+        corporis voluptatum consequatur aperiam eaque non veritatis culpa
+        mollitia labore itaque pariatur nihil hic cumque error totam asperiores
+        quaerat esse, debitis consequuntur dolorem? Impedit at sed magni amet ex
+        maiores dicta. Dolores, quas, ipsum laborum a hic atque incidunt
+        laudantium vero deserunt quisquam voluptatibus odio nulla iusto
+        provident consectetur harum quo sint iste nihil aliquam dolorum ullam
+        voluptas. Quod esse omnis harum saepe et molestias minima at, quam
+        quisquam corrupti error vitae eos culpa asperiores deleniti distinctio
+        dolores, rerum maxime vero, consequuntur voluptas. A vero, doloremque
+        reprehenderit repellendus tenetur nemo eum soluta commodi unde
+        voluptatum modi aspernatur ut officia reiciendis rem! Officia nam magnam
+        deserunt veniam aspernatur consequatur sed accusantium ea, nostrum unde
+        adipisci, quod iusto ad eveniet est corporis non maiores in cumque
+        explicabo. Temporibus eum provident illum. Dolores eligendi ut debitis
+        iste provident quisquam fugit nam placeat alias corrupti illo voluptatum
+        dolor quis magni non, nesciunt voluptates beatae, dicta repudiandae
+        aliquam! Consectetur aperiam ex deleniti laudantium eius, molestiae
+        repellat rerum praesentium blanditiis sequi voluptas. Labore recusandae
+        officia magnam, nihil unde suscipit ratione aut quia provident culpa at
+        delectus eum eligendi molestias vitae illo reiciendis exercitationem
+        necessitatibus. Placeat illum at dicta expedita, consequatur optio
+        corrupti autem praesentium! Quis ratione cum, maiores sit atque hic
+        illo! Aspernatur nemo mollitia quae amet quidem eos eius dignissimos,
+        hic voluptate explicabo quo repudiandae blanditiis voluptatem a aut
+        maxime quos commodi deleniti expedita, nam placeat. Incidunt autem
+        officiis, laboriosam cum dolorum nesciunt, possimus pariatur omnis odit
+        nisi nulla molestiae perferendis labore nobis explicabo fuga aperiam
+        iusto beatae voluptatem iure quod dolorem. Consequatur impedit veniam
+        ratione odit eligendi hic quisquam laborum. Animi blanditiis optio nemo
+        odio molestias magnam? Reprehenderit doloremque a consequatur voluptas
+        tempora, distinctio quos rem! Officia ab, doloribus sit nesciunt ipsa
+        nisi? Obcaecati praesentium voluptas perspiciatis consequatur saepe
+        dicta aperiam libero atque necessitatibus explicabo placeat officiis
+        laboriosam, beatae voluptates, ipsa minus eum architecto corporis magni
+        consectetur eaque. Inventore, aspernatur nihil. Odio dignissimos fugiat
+        deleniti, reprehenderit placeat saepe molestiae libero in, itaque
+        quisquam ullam exercitationem dicta temporibus id ad neque modi quas
+        eveniet? Fugit incidunt, consequuntur repellat in suscipit aspernatur
+        necessitatibus, vitae quam libero alias aliquid nam tempora illo
+        perferendis facilis enim corporis eveniet reiciendis, labore quod
+        similique. Alias, error reiciendis quod facilis dolore sint vero atque
+        debitis reprehenderit. Cupiditate magni molestias delectus excepturi
+        officiis voluptate doloribus dolores nobis hic ea nesciunt error eaque
+        ullam modi earum eos commodi minus aperiam, quam mollitia numquam quia
+        corporis? Voluptate magni unde magnam consequatur inventore ipsa ipsam
+        architecto quasi corrupti illum, sunt deleniti! Iste blanditiis quasi
+        consequatur recusandae dignissimos atque quos magni odio neque, eligendi
+        nemo voluptas nostrum ducimus aliquid, laborum alias? Expedita veritatis
+        a maiores odit, similique assumenda fuga totam nam quia delectus vero id
+        nobis non. Natus aut perferendis itaque impedit consequatur, mollitia
+        minus sit iste facere dolorum ipsum. Laborum ipsam labore autem
+        obcaecati nisi eos qui, beatae veniam temporibus. Consequuntur sunt
+        porro unde sint laudantium! Non vitae quidem aliquid explicabo nulla
+        architecto, assumenda voluptas nisi placeat dolores, distinctio eaque
+        pariatur maxime repudiandae porro qui id harum cupiditate impedit.
+        Assumenda incidunt dignissimos laboriosam, blanditiis sapiente, iste eos
+        a, quisquam cum ipsum libero voluptas sint culpa omnis aperiam quas
+        odit! Id nobis vero laboriosam, quod accusamus voluptatibus veniam
+        soluta.
+      </div>
+    </div>
+  </body>
+</html>
